@@ -26,4 +26,8 @@ urlpatterns = [
     path('index/',views.index,name='index'),
     path('about/',views.about,name='about'),
     path('gallery/',views.gallery,name='gallery'),
+    path('privacy/',views.privacy,name='privacy'),
+    path('contact/',views.contact,name='contact'),
+    path('department-details/',views.departmentdetails,name='departmentdetails'),
+    path('appointments/',views.appointment,name='appointment'),
 ]

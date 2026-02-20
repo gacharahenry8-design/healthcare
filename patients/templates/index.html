@@ -1,8 +1,13 @@
 {% extends 'base.html' %}
+{% load static %}
 {% block title %}
-Member_details
+appointment
 {% endblock %}
 {% block content %}
+
+
+    </div>
+  </header>
 
   <main class="main">
 
@@ -12,7 +17,7 @@ Member_details
         <div class="row align-items-center">
           <div class="col-lg-5">
             <div class="hero-image" data-aos="fade-right" data-aos-delay="100">
-              <img src="../../hospital/static/assets/img/health/staff-8.webp" alt="Healthcare Professional" class="img-fluid main-image">
+              <img src="{% static 'assets/img/health/staff-8.webp' %}" alt="Healthcare Professional" class="img-fluid main-image">
               <div class="floating-card emergency-card" data-aos="fade-up" data-aos-delay="300">
                 <div class="card-content">
                   <i class="bi bi-telephone-fill"></i>
@@ -122,7 +127,7 @@ Member_details
           <div class="col-lg-7" data-aos="fade-right" data-aos-delay="200">
             <div class="image-grid">
               <div class="primary-image">
-                <img src="../../hospital/static/assets/img/health/facilities-6.webp" alt="Modern hospital facility" class="img-fluid">
+                <img src="assets/img/health/facilities-6.webp" alt="Modern hospital facility" class="img-fluid">
                 <div class="certification-badge">
                   <i class="bi bi-award"></i>
                   <span>JCI Accredited</span>
@@ -130,10 +135,10 @@ Member_details
               </div>
               <div class="secondary-images">
                 <div class="small-image">
-                  <img src="../../hospital/static/assets/img/health/consultation-3.webp" alt="Doctor consultation" class="img-fluid">
+                  <img src="assets/img/health/consultation-3.webp" alt="Doctor consultation" class="img-fluid">
                 </div>
                 <div class="small-image">
-                  <img src="../../hospital/static/assets/img/health/surgery-2.webp" alt="Medical procedure" class="img-fluid">
+                  <img src="assets/img/health/surgery-2.webp" alt="Medical procedure" class="img-fluid">
                 </div>
               </div>
             </div>
@@ -248,7 +253,7 @@ Member_details
               <div class="col-lg-6 order-lg-2">
                 <div class="department-visual">
                   <div class="image-wrapper">
-                    <img src="../../hospital/static/assets/img/health/emergency-3.webp" alt="Emergency Department" class="img-fluid">
+                    <img src="assets/img/health/emergency-3.webp" alt="Emergency Department" class="img-fluid">
                   </div>
                 </div>
               </div>
@@ -424,7 +429,7 @@ Member_details
                 <i class="fas fa-heartbeat"></i>
               </div>
               <div class="service-image">
-                <img src="../../hospital/static/assets/img/health/cardiology-2.webp" alt="Service" class="img-fluid" loading="lazy">
+                <img src="assets/img/health/cardiology-2.webp" alt="Service" class="img-fluid" loading="lazy">
               </div>
               <div class="service-content">
                 <h3>Cardiology Excellence</h3>
@@ -440,7 +445,7 @@ Member_details
                 <i class="fas fa-brain"></i>
               </div>
               <div class="service-image">
-                <img src="../../hospital/static/assets/img/health/neurology-3.webp" alt="Service" class="img-fluid" loading="lazy">
+                <img src="assets/img/health/neurology-3.webp" alt="Service" class="img-fluid" loading="lazy">
               </div>
               <div class="service-content">
                 <h3>Neurology Care</h3>
@@ -456,7 +461,7 @@ Member_details
                 <i class="fas fa-bone"></i>
               </div>
               <div class="service-image">
-                <img src="../../hospital/static/assets/img/health/orthopedics-1.webp" alt="Service" class="img-fluid" loading="lazy">
+                <img src="assets/img/health/orthopedics-1.webp" alt="Service" class="img-fluid" loading="lazy">
               </div>
               <div class="service-content">
                 <h3>Orthopedic Surgery</h3>
@@ -472,7 +477,7 @@ Member_details
                 <i class="fas fa-baby"></i>
               </div>
               <div class="service-image">
-                <img src="../../hospital/static/assets/img/health/pediatrics-4.webp" alt="Service" class="img-fluid" loading="lazy">
+                <img src="assets/img/health/pediatrics-4.webp" alt="Service" class="img-fluid" loading="lazy">
               </div>
               <div class="service-content">
                 <h3>Pediatric Care</h3>
@@ -488,7 +493,7 @@ Member_details
                 <i class="fas fa-ribbon"></i>
               </div>
               <div class="service-image">
-                <img src="../../hospital/static/assets/img/health/oncology-2.webp" alt="Service" class="img-fluid" loading="lazy">
+                <img src="assets/img/health/oncology-2.webp" alt="Service" class="img-fluid" loading="lazy">
               </div>
               <div class="service-content">
                 <h3>Oncology Treatment</h3>
@@ -504,7 +509,7 @@ Member_details
                 <i class="fas fa-flask"></i>
               </div>
               <div class="service-image">
-                <img src="../../hospital/static/assets/img/health/laboratory-3.webp" alt="Service" class="img-fluid" loading="lazy">
+                <img src="assets/img/health/laboratory-3.webp" alt="Service" class="img-fluid" loading="lazy">
               </div>
               <div class="service-content">
                 <h3>Laboratory Services</h3>
@@ -590,7 +595,7 @@ Member_details
               <div class="specialist-info">
                 <div class="profile-section">
                   <div class="profile-image">
-                    <img src="../../hospital/static/assets/img/health/staff-1.webp" alt="Dr. Jennifer Morgan" class="img-fluid">
+                    <img src="assets/img/health/staff-1.webp" alt="Dr. Jennifer Morgan" class="img-fluid">
                     <div class="online-status active"></div>
                   </div>
                   <div class="specialist-data">
@@ -626,7 +631,7 @@ Member_details
               <div class="specialist-info">
                 <div class="profile-section">
                   <div class="profile-image">
-                    <img src="../../hospital/static/assets/img/health/staff-3.webp" alt="Dr. Robert Kim" class="img-fluid">
+                    <img src="assets/img/health/staff-3.webp" alt="Dr. Robert Kim" class="img-fluid">
                     <div class="online-status busy"></div>
                   </div>
                   <div class="specialist-data">
@@ -662,7 +667,7 @@ Member_details
               <div class="specialist-info">
                 <div class="profile-section">
                   <div class="profile-image">
-                    <img src="../../hospital/static/assets/img/health/staff-5.webp" alt="Dr. Sarah Thompson" class="img-fluid">
+                    <img src="assets/img/health/staff-5.webp" alt="Dr. Sarah Thompson" class="img-fluid">
                     <div class="online-status active"></div>
                   </div>
                   <div class="specialist-data">
@@ -698,7 +703,7 @@ Member_details
               <div class="specialist-info">
                 <div class="profile-section">
                   <div class="profile-image">
-                    <img src="../../hospital/static/assets/img/health/staff-7.webp" alt="Dr. Michael Rivera" class="img-fluid">
+                    <img src="assets/img/health/staff-7.webp" alt="Dr. Michael Rivera" class="img-fluid">
                     <div class="online-status offline"></div>
                   </div>
                   <div class="specialist-data">
@@ -734,7 +739,7 @@ Member_details
               <div class="specialist-info">
                 <div class="profile-section">
                   <div class="profile-image">
-                    <img src="../../hospital/static/assets/img/health/staff-9.webp" alt="Dr. Lisa Garcia" class="img-fluid">
+                    <img src="assets/img/health/staff-9.webp" alt="Dr. Lisa Garcia" class="img-fluid">
                     <div class="online-status active"></div>
                   </div>
                   <div class="specialist-data">
@@ -770,7 +775,7 @@ Member_details
               <div class="specialist-info">
                 <div class="profile-section">
                   <div class="profile-image">
-                    <img src="../../hospital/static/assets/img/health/staff-12.webp" alt="Dr. Daniel Wong" class="img-fluid">
+                    <img src="assets/img/health/staff-12.webp" alt="Dr. Daniel Wong" class="img-fluid">
                     <div class="online-status active"></div>
                   </div>
                   <div class="specialist-data">
@@ -837,7 +842,7 @@ Member_details
             </div>
             <div class="col-lg-6">
               <div class="hero-image" data-aos="zoom-in" data-aos-delay="300">
-                <img src="../../hospital/static/assets/img/health/showcase-2.webp" alt="Healthcare Excellence" class="img-fluid">
+                <img src="assets/img/health/showcase-2.webp" alt="Healthcare Excellence" class="img-fluid">
               </div>
             </div>
           </div>
@@ -937,5 +942,4 @@ Member_details
     </section><!-- /Call To Action Section -->
 
   </main>
-
- {% endblock %}
+{% endblock %}
